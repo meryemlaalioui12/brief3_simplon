@@ -1,4 +1,5 @@
 📊 Analyse des Performances Commerciales
+
 1️⃣ Concentration du chiffre d’affaires sur les produits leaders
 
 L’analyse du Top 5 produits met en évidence une forte contribution d’un nombre restreint de références au chiffre d’affaires global. Les produits leaders génèrent une part significative des revenus, avec des performances relativement proches les unes des autres.
